@@ -80,7 +80,8 @@ def station_stats(df):
     # display most frequent combination of start station and end station trip
 
 
-    print("\nThis took %s seconds." % (time.time() - start_time))
+    elapsed_time = time.time() - start_time
+    print(f"\nThis took {elapsed_time:.2f} seconds.")
     print('-'*40)
 
 
