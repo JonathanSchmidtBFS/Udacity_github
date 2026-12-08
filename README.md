@@ -1,17 +1,24 @@
->**Note**: Please **fork** the current Udacity repository so that you will have a **remote** repository in **your** Github account. Clone the remote repository to your local machine. Later, as a part of the project "Post your Work on Github", you will push your proposed changes to the remote repository in your Github account.
+# NYC Bikeshare Data Analysis
 
-### Date created
-Include the date you created this project and README file.
+## Date created
+December 8, 2026
 
-### Project Title
-Replace the Project Title
+## Description
+This project analyzes New York City bikeshare data using Python. It allows users to explore usage statistics and discover patterns in bikeshare activity.
 
-### Description
-Describe what your project is about and what it does
+## Files
+- `bikeshare.py` – Python script for analyzing bikeshare data.
+- `new_york_city.csv` – Dataset used for the analysis (excluded from Git tracking).
+- `.gitignore` – Prevents the dataset from being uploaded to GitHub.
 
-### Files used
-Include the files used
+## Requirements
+- Python 3
+- pandas
 
-### Credits
-It's important to give proper credit. Add links to any repo that inspired you or blogposts you consulted.
+## How to Run
+Run the following command in the project directory:
 
+`python bikeshare.py`
+
+## Credits
+Project completed as part of the Udacity Programming for Data Science with Python Nanodegree.

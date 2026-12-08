@@ -1,7 +1,10 @@
 import time
 import pandas as pd
 import numpy as np
-
+# NYC Bikeshare Data Analysis
+# This script analyzes New York City bikeshare data.
+# It helps users explore bikeshare usage statistics
+# and identify patterns in the dataset.
 CITY_DATA = { 'chicago': 'chicago.csv',
               'new york city': 'new_york_city.csv',
               'washington': 'washington.csv' }
