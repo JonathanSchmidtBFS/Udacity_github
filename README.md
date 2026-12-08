@@ -22,3 +22,7 @@ Run the following command in the project directory:
 
 ## Credits
 Project completed as part of the Udacity Programming for Data Science with Python Nanodegree.
+
+## Data Handling
+
+The New York City dataset is stored locally and excluded from Git tracking using .gitignore.
