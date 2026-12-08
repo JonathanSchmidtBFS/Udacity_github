@@ -26,3 +26,9 @@ Project completed as part of the Udacity Programming for Data Science with Pytho
 ## Data Handling
 
 The New York City dataset is stored locally and excluded from Git tracking using .gitignore.
+
+## Version Control
+
+This project uses Git for version control.
+Documentation and code improvements are developed
+in separate branches before being merged into master.
